@@ -14,7 +14,7 @@
 ```
 {
   "module_crawl":"https://api.uzpeng.top/crawl",
-  "documentation_url":""
+  "documentation_url":"https://github.com/UZPENG/REST-JAVA-WEB/wiki/Documentions"
 }
 ```
 ### 获取指定模块下的可使用api
@@ -23,7 +23,7 @@
 ```
 {
   "car_list_url":"https://api.uzpeng.top/crawl/car",
-  "documentation_url":""
+  "documentation_url":"https://github.com/UZPENG/REST-JAVA-WEB/wiki/Documentions"
 }
 ```
 ### 获取车辆的列表
